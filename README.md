@@ -6,3 +6,6 @@ I do not want to force myself into repository work, but sometimes I will work ha
 
 Here are some links that you may like.
 - [https://lanzoor.dev/](https://lanzoor.dev/): my personal site with my projects
+
+# :3c
+:3c
